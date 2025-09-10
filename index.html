@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Emoji Maker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎨 Custom Emoji Maker</h1>
+  
+  <div class="emoji-builder">
+    <canvas id="emojiCanvas" width="250" height="250"></canvas>
+    
+    <div class="controls">
+      <label>Face Shape:
+        <select id="shapeSelect">
+          <option value="circle">Circle</option>
+          <option value="square">Square</option>
+          <option value="oval">Oval</option>
+          <option value="star">Star</option>
+        </select>
+      </label>
+
+      <label>Face Color: 
+        <input type="color" id="faceColor" value="#FFD93B">
+      </label>
+
+      <label>Eyes:
+        <select id="eyesSelect">
+          <option value="normal">Normal</option>
+          <option value="happy">Happy</option>
+          <option value="wink">Wink</option>
+          <option value="angry">Angry</option>
+          <option value="hearts">Heart Eyes</option>
+          <option value="sunglasses">Sunglasses</option>
+        </select>
+      </label>
+
+      <label>Mouth:
+        <select id="mouthSelect">
+          <option value="smile">Smile</option>
+          <option value="open">Open</option>
+          <option value="sad">Sad</option>
+          <option value="surprised">Surprised</option>
+          <option value="tongue">Tongue Out</option>
+          <option value="flat">Flat</option>
+        </select>
+      </label>
+
+      <label>Accessory:
+        <select id="accessorySelect">
+          <option value="none">None</option>
+          <option value="hat">Hat</option>
+          <option value="glasses">Glasses</option>
+          <option value="mustache">Mustache</option>
+        </select>
+      </label>
+
+      <button id="downloadBtn">Download Emoji</button>
+    </div>
+  </div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
